@@ -1,0 +1,17 @@
+[
+  {
+    "id": "101",
+    "title": "1BR Apartment — Comstock Drive",
+    "address": "58 Comstock Dr, Ventura, CA 93001",
+    "summary": "Bright 1 bedroom near shops and transit. Month-to-month available. Utilities included; small pets allowed.",
+    "description": "Fully furnished option available. Utilities included. Secure entry. Small pets allowed with deposit. Quiet neighborhood, quick access to shopping and transit.",
+    "price": 700,
+    "deposit": 200,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 520,
+    "lease": "Month-to-month",
+    "pets": "Allowed (small pets)",
+    "photo": "images/listing-101.jpg"
+  }
+]

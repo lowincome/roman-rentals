@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roman Rentals — Find your next home</title>
+  <meta name="description" content="Roman Rentals — Bright apartments and homes for rent in Ventura, CA. Apply online or contact leasing." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#">Roman Rentals</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#listings">Listings</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="cta" href="#contact">Apply / Contact</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-inner">
+        <h1 id="hero-heading">Find your next home with Roman Rentals</h1>
+        <p>Quality apartments, flexible month-to-month leases, and friendly leasing in Ventura, CA.</p>
+        <form id="searchForm" class="search" aria-label="Search listings">
+          <input type="text" id="searchInput" placeholder="Search by address, city, ZIP, or keyword" />
+          <select id="bedrooms" aria-label="Bedrooms">
+            <option value="">Any beds</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+          </select>
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Listings -->
+    <section id="listings" class="wrap" aria-labelledby="listings-heading">
+      <h2 id="listings-heading">Available Listings</h2>
+      <div id="listingsGrid" class="grid" role="list"></div>
+      <div id="noResults" class="muted" hidden>No listings match your search.</div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="wrap about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Roman Rentals</h2>
+      <p>We are a small, local rental provider offering transparent pricing and responsive maintenance. Online applications and flexible lease terms available.</p>
+      <ul>
+        <li>Month-to-month and fixed-term leases</li>
+        <li>Pet friendly options</li>
+        <li>Utilities included on select listings</li>
+      </ul>
+    </section>
+
+    <!-- Contact / Apply -->
+    <section id="contact" class="wrap contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact & Apply</h2>
+      <p>Have questions or want to apply? Use the contact form below or email <strong>leasing@roman-rentals.example</strong>.</p>
+
+      <!-- Configure this action for Formspree or Netlify -->
+      <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+        <label>
+          Full name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="_replyto" required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" />
+        </label>
+        <label>
+          Message / Which listing (ID or address)
+          <textarea name="message" rows="4"></textarea>
+        </label>
+        <input type="text" name="_gotcha" style="display:none" />
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> Roman Rentals. All rights reserved.</p>
+      <small class="muted">Listings subject to availability. Fees and deposits may apply.</small>
+    </div>
+  </footer>
+
+  <!-- Listing detail modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
